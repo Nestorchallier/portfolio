@@ -1,0 +1,7 @@
+{
+  "titulo": "Dashboard de comisiones y cobros",
+  "descripcion": "Próximamente — dashboard interactivo que lee un Excel multi-hoja (sueldos, cobros por recorrido, pagos) y calcula comisiones y objetivos en tiempo real.",
+  "tecnologias": ["Chart.js", "HTML/JS"],
+  "estado": "proximamente",
+  "orden": 2
+}

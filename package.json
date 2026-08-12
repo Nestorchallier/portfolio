@@ -1,0 +1,9 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portfolio de Nestor Challier — genera index.html a partir de proyectos/",
+  "scripts": {
+    "build": "node scripts/build.js"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "titulo": "Título corto del proyecto",
+  "descripcion": "2-3 líneas: el problema que resolvías, los datos que usaste, y la herramienta final.",
+  "tecnologias": ["Python", "Excel", "Power BI"],
+  "estado": "completo",
+  "demo": null,
+  "repo": null,
+  "orden": 99
+}

@@ -1,0 +1,7 @@
+{
+  "titulo": "Panel unificado de gestión",
+  "descripcion": "Próximamente — aplicación que integra dashboards, buscador, calculadora y mensajería en un único panel con navegación lateral.",
+  "tecnologias": ["UI", "Integración"],
+  "estado": "proximamente",
+  "orden": 4
+}

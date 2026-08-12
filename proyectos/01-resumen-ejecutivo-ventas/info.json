@@ -1,0 +1,9 @@
+{
+  "titulo": "Resumen ejecutivo de ventas",
+  "descripcion": "Procesé un dataset de ventas de una pizzería y armé automáticamente, con Python (openpyxl), una hoja de Resumen Ejecutivo: KPIs por categoría y producto, rankings, tendencias mensuales, formato condicional e insights de negocio escritos a partir de los propios datos.",
+  "tecnologias": ["Python", "openpyxl", "Excel", "KPIs"],
+  "estado": "completo",
+  "demo": null,
+  "repo": null,
+  "orden": 1
+}

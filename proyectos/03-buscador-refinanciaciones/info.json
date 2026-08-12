@@ -1,0 +1,7 @@
+{
+  "titulo": "Buscador de refinanciaciones",
+  "descripcion": "Próximamente — herramienta de búsqueda de clientes por nombre/DNI/préstamo con cálculo automático de condiciones de refinanciación.",
+  "tecnologias": ["Excel", "Lógica de negocio"],
+  "estado": "proximamente",
+  "orden": 3
+}
