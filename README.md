@@ -2,7 +2,7 @@
 
 Portfolio de data analytics, publicado con GitHub Pages. Estética "libro de trabajo": barra de fórmulas, solapas de hoja de cálculo como navegación, y cada proyecto es una "Hoja".
 
-🔗 Publicado en: `https://nestor-challier.github.io/portfolio/`
+🔗 Publicado en: `https://nestorchallier.github.io/portfolio/`
 
 ## Estructura del repo
 
@@ -67,7 +67,7 @@ Creá el repo vacío en GitHub (sin README, sin .gitignore, sin licencia — ya 
 
 ```bash
 git branch -M main
-git remote add origin https://github.com/nestor-challier/portfolio.git
+git remote add origin https://github.com/Nestorchallier/portfolio.git
 git push -u origin main
 ```
 
